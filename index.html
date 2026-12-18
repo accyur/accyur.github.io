@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krutin Vallala — Finance & Entrepreneurship</title>
+<meta name="description" content="Krutin Vallala, Finance Intern at Todd and Quantitative Finance student at Stevens. Ventures, community projects and reporting from Hoboken, NJ.">
+<link rel="icon" href="KV-Cobalt.svg">
+<link rel="preload" href="Geist.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#17172C">
+<link rel="stylesheet" href="style.css?v=20">
+<script defer src="gsap.min.js"></script>
+<script defer src="ScrollTrigger.min.js"></script>
+<script defer src="metal.js"></script>
+<script defer src="site.js?v=20"></script>
+</head>
+<body>
+<div class="opening" aria-hidden="true"><img src="KV-Motion.svg" alt="" width="126" height="72"></div>
+<header>
+ <a class="mark" href="#home" aria-label="Krutin Vallala home"><img src="KV-Ivory.svg" alt="" width="48" height="28"></a>
+ <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ <nav id="links" aria-label="Main"><a href="#journey">Journey</a><a href="#work">Work</a><a href="#writing">Writing</a></nav>
+</header>
+<div class="header-actions"><button id="motion-toggle" type="button" aria-pressed="false" hidden>Motion</button><a class="contact" href="#contact">Contact &#8599;</a></div>
+<main>
+<section class="hero" id="home" aria-label="Introduction">
+ <div class="lead">
+  <h1>Krutin Vallala</h1>
+  <p>Finance Intern at <a href="https://toddagriscience.com/">Todd</a><br>Quantitative Finance at <a href="https://www.stevens.edu/">Stevens</a></p>
+  <a class="read-story" href="#journey">Explore my journey <span aria-hidden="true">&#8595;</span></a>
+ </div>
+ <div class="stage"><video class="tide" src="tide.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video><canvas aria-hidden="true" width="900" height="900"></canvas></div>
+</section>
+<section class="film-scroll" aria-label="Personal film">
+ <div class="film-screen">
+  <video id="personal-film" src="krutin-film.mp4" muted loop playsinline preload="metadata" aria-label="Krutin Vallala, from esports to finance"></video>
+ </div>
+</section>
+<section id="journey" class="page" aria-labelledby="journey-title">
+ <h2  id="journey-title">How I got here</h2>
+ <div class="journey-layout">
+  <nav class="journey-nav" aria-label="Jump to a chapter">
+   <a href="#first-client" aria-current="location">High school</a>
+   <a href="#applications">College applications</a>
+   <a href="#stevens">Stevens</a>
+  </nav>
+  <div class="journey-entries">
+   <article class="journey-entry" id="first-client">
+    <p class="eyebrow">Robbinsville</p>
+    <h3>I started by streaming games at 13.</h3>
+    <p>I ran into creator contracts I didn't know how to read. That got me curious about how the business worked, and I started managing esports players and social media creators in high school.</p>
+   </article>
+   <article class="journey-entry" id="applications">
+    <p class="eyebrow">College application season</p>
+    <h3>One call stuck with me.</h3>
+    <p>A creator we worked with told me he’d used his earnings to pay for college. When I sat down to write my applications, that was the story I kept coming back to. It explained why I cared about a deal long after it had closed.</p>
+    <p>Back in Robbinsville, I started my school's first DECA chapter so students could practice for competitions and meet people working in business.</p>
+   </article>
+   <article class="journey-entry" id="stevens">
+    <p class="eyebrow">Now in Hoboken</p>
+    <h3>I wanted to understand the other side of the deal.</h3>
+    <p>I’m studying quantitative finance at Stevens and interning at Todd. After helping creators negotiate deals, I’m curious about how investors decide which founders to back when there’s still very little data.</p>
+    <p>I also report for <a class="journey-link" href="#writing">The Stute</a>. It gives me a reason to ask people around Hoboken what they’re working on and why.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="work" class="page">
+<h2>Selected work</h2>
+<div class="work-frame">
+<video class="tide" src="tide.mp4" muted playsinline loop preload="none" aria-hidden="true"></video>
+<div class="work-track" id="work-track" aria-label="Selected projects">
+<article class="work-entry" id="todd"><span class="eyebrow">Finance Intern</span><h3>Todd</h3>
+<div><p>I work on the finance side of an agricultural startup. One question I keep coming back to is how a farmer decides whether a new tool is worth a season’s investment.</p><a class="work-link" href="https://toddagriscience.com/" target="_blank" rel="noopener">Visit Todd</a></div><img class="project-mark" src="todd-logo.svg" alt="Todd"></article>
+<article class="work-entry" id="talent-manager"><span class="eyebrow">Esports and Social Media</span><h3>Talent Manager</h3>
+<div><p>I manage esports players with over $100,000 in tournament winnings and coordinate their training schedules and branding.</p><p>I grew my creators' combined audience to more than 200,000 followers and increased average viewer engagement by 22% by analyzing content performance. I also managed sponsorships, public relations, and player contracts across five competitive seasons.</p></div></article>
+<article class="work-entry" id="deca"><span class="eyebrow">Founder &amp; President</span><h3>Robbinsville DECA</h3>
+<div><p>Over 80 students came to our first meeting. By the time registration closed, 150 had signed up for our high school’s first DECA chapter. I ran weekly meetings and helped students practice for competitions and put together their first résumés.</p></div><img class="project-mark" src="nj-deca-logo.png" alt="New Jersey DECA"></article>
+</div>
+<div class="work-controls" role="group" aria-label="Project carousel controls" hidden>
+ <button type="button" data-step="-1" aria-label="Previous project" aria-controls="work-track">&#8592;</button>
+ <span id="work-counter" aria-live="polite">01 / 03</span>
+ <button type="button" data-step="1" aria-label="Next project" aria-controls="work-track">&#8594;</button>
+</div>
+</div></section>
+
+
+<section class="page" id="writing">
+<h2>Writing for The Stute</h2>
+<a class="story" href="https://thestute.com/2026/10/16/hoboken-selected-for-70000-in-resident-led-neighborhood-projects/" target="_blank" rel="noopener"><strong>Hoboken selected for $70,000 in resident-led neighborhood projects</strong><span>Oct 16, 2026</span></a>
+<a class="story" id="tennis" href="https://thestute.com/2026/10/09/mens-tennis-ita-day-1-2-results/" target="_blank" rel="noopener"><strong>Men’s Tennis ITA Day 1 &amp; 2 results</strong><span>Oct 9, 2026</span></a>
+<a class="story" href="https://thestute.com/2026/09/11/class-of-2030-march-up-wittpenn-walk/" target="_blank" rel="noopener"><strong>Class of 2030 march up Wittpenn Walk!</strong><span>Sep 11, 2026</span></a>
+<a class="archive" href="https://thestute.com/author/krutin-vallala/" target="_blank" rel="noopener">All articles in The Stute</a>
+</section>
+<footer id="contact">
+<div class="stage" aria-hidden="true"><canvas width="900" height="900"></canvas></div>
+<h2>Let’s talk.</h2>
+<div><a href="mailto:krutin.vallala@gmail.com" id="email">krutin.vallala@gmail.com</a>
+<button id="copy" aria-label="Copy email" title="Copy email"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button>
+<a href="https://www.linkedin.com/in/krutinvallala/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="credits"><img src="KV-Ivory.svg" width="42" height="24" alt=""><span>© 2026 Krutin Vallala</span><a href="#home">Back to top ↑</a></div>
+</footer>
+</main>
+<div id="status" role="status"></div>
+</body></html>

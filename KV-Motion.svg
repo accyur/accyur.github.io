@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 130" role="img" aria-label="Krutin Vallala">
+<style>
+path{stroke:#2b43d7;fill:none;stroke-width:23;stroke-linecap:round;stroke-linejoin:round}
+circle{fill:#ff9569;transform-origin:207px 17px}
+@media(prefers-reduced-motion:no-preference){
+path{stroke-dasharray:1 1;animation:draw .66s cubic-bezier(.4,0,.2,1) both}
+path+path{animation-duration:.92s;animation-delay:.14s}
+circle{animation:spot .55s .83s both}
+}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:0}3%{opacity:1}100%{stroke-dashoffset:0}}
+@keyframes spot{0%{opacity:0;transform:translate(-14px,18px) scale(.1)}60%{opacity:1;transform:scale(1.14)}100%{opacity:1;transform:scale(1)}}
+</style>
+<path pathLength="1" d="M22 115L39 15"/>
+<path pathLength="1" d="M95 115L40 67L111 15L143 115L185 51"/>
+<circle cx="207" cy="17" r="14"/>
+</svg>
